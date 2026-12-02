@@ -1,30 +1,77 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DubbyGo — Download</title>
+<title>DubbyGo — Official APK Download</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#000;color:#fff;font-family:Arial,sans-serif;text-align:center;padding:40px 20px}
-.logo{width:96px;height:96px;margin:0 auto;background:#111;border:2px solid #ff2d55;border-radius:24px;font-size:56px;font-weight:bold;line-height:96px}
-.logo span{color:#ff2d55}
-h1{font-size:34px;margin:18px 0 6px}
-h1 b{color:#ff2d55}
-p{color:#bbb;font-size:16px;margin:8px 0 24px}
-.btn{display:inline-block;background:#ff2d55;color:#fff;font-size:20px;font-weight:bold;padding:16px 42px;border-radius:40px;text-decoration:none}
-.note{color:#888;font-size:14px;margin-top:18px;line-height:1.6}
-.feat{color:#ddd;font-size:15px;margin-top:28px;line-height:2}
-.small{color:#666;font-size:13px;margin-top:34px}
-.small a{color:#ff2d55;text-decoration:none}
+*{box-sizing:border-box}body{margin:0;background:#000;color:#fff;font-family:'Plus Jakarta Sans',Arial,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px 60px}
+header{display:flex;align-items:center;gap:12px;padding:22px 0}
+.logo{width:52px;height:52px;background:#111;border:2px solid #ff2d55;border-radius:14px;font-family:Sora;font-size:28px;font-weight:800;line-height:48px;text-align:center}.logo span{color:#ff2d55}
+header b{font-family:Sora;font-size:26px}header b i{color:#ff2d55;font-style:normal}
+nav{margin-left:auto;display:flex;gap:18px}nav a{color:#bbb;text-decoration:none;font-size:14px}
+.hero{text-align:center;padding:34px 0 10px}
+.hero h1{font-family:Sora;font-size:38px;line-height:1.2;margin:0 0 12px}.hero h1 i{color:#ff2d55;font-style:normal}
+.hero p{color:#bbb;font-size:17px;line-height:1.6;margin:0 0 26px}
+.btn{display:inline-block;background:#ff2d55;color:#fff;font-size:20px;font-weight:700;padding:16px 46px;border-radius:40px;text-decoration:none}
+.badges{margin-top:20px;color:#999;font-size:14px}.badges b{color:#fff}
+h2{font-family:Sora;font-size:26px;margin:52px 0 8px;text-align:center}
+.sub{color:#999;text-align:center;font-size:15px;line-height:1.6;margin:0 0 24px}
+.posters{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+.poster img{width:100%;border-radius:16px;border:1px solid #222;display:block}
+.poster b{display:block;margin:12px 0 4px;font-size:15px}.poster p{color:#999;font-size:13px;line-height:1.5;margin:0}
+.disclaimer{color:#888;font-size:13px;line-height:1.7;background:#0d0d0d;border:1px solid #1f1f1f;border-radius:12px;padding:16px;margin-top:24px}
+.feats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:8px}
+.feat{background:#0d0d0d;border:1px solid #1f1f1f;border-radius:14px;padding:18px}.feat b{font-size:16px}.feat p{color:#999;font-size:13.5px;line-height:1.6;margin:8px 0 0}
+.info{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:8px}
+.info span{background:#0d0d0d;border:1px solid #1f1f1f;border-radius:20px;padding:9px 16px;font-size:13.5px;color:#ccc}.info span b{color:#fff}
+.steps{max-width:640px;margin:0 auto}.steps li{color:#ccc;font-size:15px;line-height:1.7;margin-bottom:10px}.steps li b{color:#fff}
+.note{background:#14101a;border:1px solid #ff2d55;border-radius:12px;padding:16px;color:#ddd;font-size:14px;line-height:1.7;margin-top:22px}
+footer{text-align:center;color:#666;font-size:13px;margin-top:56px;line-height:2}footer a{color:#ff2d55;text-decoration:none}
+@media(max-width:640px){.posters,.feats{grid-template-columns:1fr}.hero h1{font-size:30px}nav{display:none}}
 </style>
 </head>
 <body>
-<div class="logo">D<span>Go</span></div>
-<h1>Dubby<b>Go</b></h1>
-<p>Create, share and grow — reels, live, stories and chat.</p>
-<a class="btn" href="https://drive.google.com/uc?export=download&id=1TIwY_-yUilF-0NbKIf5aeEI-_IEikPxB">Download APK</a>
-<p class="note">Android v119 • Free<br>Play Protect warning aaye to "Install anyway" dabao — app safe hai.</p>
-<div class="feat">Short reels • Go live • Private chats<br>DubbyGo AI • Partner Program</div>
-<p class="small">Made in India • <a href="https://dubbygo.blogspot.com/p/privacy-policy.html">Privacy Policy</a> • <a href="https://dubbygo.github.io/dubbygo/">DubbyGo site</a></p>
+<div class="wrap">
+<header><div class="logo">D<span>Go</span></div><b>Dubby<i>Go</i></b><nav><a href="#posters">Posters</a><a href="#features">Features</a><a href="#install">Install Guide</a></nav></header>
+<section class="hero">
+<h1>India ka apna <i>social app</i></h1>
+<p>Reels, Stories, Posts, Live aur private chat — sab kuch ek hi app me. Apni duniya banao, apne logo tak pahuncho, aur creator banke kamao bhi.</p>
+<a class="btn" href="https://drive.google.com/uc?export=download&id=1TIwY_-yUilF-0NbKIf5aeEI-_IEikPxB">APK Download Karein</a>
+<div class="badges"><b>Bilkul Free</b> &nbsp;•&nbsp; Halki APK — sirf ~3 MB &nbsp;•&nbsp; Private chat encrypted</div>
+</section>
+<h2 id="posters">DubbyGo par aisa ho sakta hai aapka safar</h2>
+<p class="sub">Reels banao, live jao, aur creator banke aage badho — teeno poster ek ke neeche ek diye hain, taaki aap aaram se dekh sako ki DubbyGo par experience kaisa dikh sakta hai.</p>
+<div class="posters">
+<div class="poster"><img src="https://dubbygo.github.io/poster-earnings.jpg" alt="Poster 1 - Earnings Dashboard"><b>Poster 1 · Earnings Dashboard</b><p>Apni kamai, ek hi dashboard par — apni growth aur progress ek hi jagah track karo.</p></div>
+<div class="poster"><img src="https://dubbygo.github.io/poster-reels.jpg" alt="Poster 2 - Reels"><b>Poster 2 · Reels</b><p>Amazing reels dekho — aur khud bhi banao. Achhi content ko real views milte hain.</p></div>
+<div class="poster"><img src="https://dubbygo.github.io/poster-live.jpg" alt="Poster 3 - Live"><b>Poster 3 · Live</b><p>Kahin se bhi live jao — comments, likes aur pyaar, sab real time me.</p></div>
+</div>
+<p class="disclaimer">Ek saaf baat: upar wale poster sirf example (illustration) hain — inme dikhaye gaye rakam, balance aur numbers kisi real user ki asal kamai ya asal data nahi hain. Ye bas ye dikhane ke liye hain ki mehnat aur achhi content se aap bhi aisi growth ki taraf badh sakte hain. Asal kamai aapki content, real views aur Partner Program ki eligibility (1,000 followers + 3 mahine me 1,50,000 views) par depend karti hai — koi rakam guarantee nahi hai.</p>
+<h2 id="features">Sab kuch, ek hi app me</h2>
+<p class="sub">DubbyGo un sab cheezon ko ek saath laata hai jinke liye aaj aapko 3–4 alag apps rakhne padte hain.</p>
+<div class="feats">
+<div class="feat"><b>Reels</b><p>60 second tak ke vertical video banayein, 21 filters ke saath shoot karein, aur poore India tak pahunchein.</p></div>
+<div class="feat"><b>Stories</b><p>Roz ke pal 24 ghante wali stories me share karein — frame apne aap format ke hisaab se set ho jata hai.</p></div>
+<div class="feat"><b>Live</b><p>Apne followers ke saath live jayein, comments aur likes ke saath baat karein.</p></div>
+<div class="feat"><b>Private Chat</b><p>Username search karke kisi se bhi chat shuru karein. Messages end-to-end encryption se surakshit rehte hain.</p></div>
+<div class="feat"><b>Posts aur Profile</b><p>Photo posts, profile par reels ke view counts, aur Posts / Reels / Tagged tabs.</p></div>
+<div class="feat"><b>DubbyGo AI</b><p>App ke andar hi AI assistant — DubbyGo ke baare me koi bhi sawal puchein, turant jawab payein.</p></div>
+</div>
+<h2>App ki jaankari</h2>
+<div class="info"><span>Platform <b>Android</b></span><span>Size <b>~3 MB</b></span><span>Price <b>Free</b></span><span>Package <b>com.dubbygo.app</b></span><span>Banaya <b>India me</b></span></div>
+<h2 id="install">Install kaise karein</h2>
+<div class="steps"><ol>
+<li><b>Upar wale button se APK download karein.</b></li>
+<li>Download ke baad file kholein — "Allow from this source" aaye to allow karein (ye Android ki aam permission hai).</li>
+<li>Play Protect scan aaye to scan hone dein — DubbyGo nayi app hai, isliye ye sawal aana aam baat hai.</li>
+<li><b>"Harmful app" wala message aaye to darna nahi hai</b> — "Install anyway" dabayein, app safe hai.</li>
+</ol></div>
+<p class="note">Sirf yahi official page se download karein. Kisi WhatsApp forward ya anjaan link se mili APK asli DubbyGo nahi ho sakti. Samsung Galaxy Store aur Amazon Appstore par listing ki taiyaari chal rahi hai.</p>
+<div style="text-align:center;margin-top:36px"><a class="btn" href="https://drive.google.com/uc?export=download&id=1TIwY_-yUilF-0NbKIf5aeEI-_IEikPxB">APK Download Karein</a></div>
+<footer>Made in India · <a href="https://dubbygo.blogspot.com/p/privacy-policy.html">Privacy Policy</a> · <a href="https://dubbygo.github.io/dubbygo/">DubbyGo site</a><br>DubbyGo — Create, share and grow.</footer>
+</div>
 </body>
 </html>
